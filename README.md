@@ -182,6 +182,7 @@ This repository aims to provide a comprehensive list of high-quality AI products
 - [Synthesia](https://www.synthesia.io/) - Create AI videos from text.
 - [RunwayML](https://runwayml.com/) - AI-powered video editing tools.
 - [D-ID](https://www.d-id.com/) - Create talking avatar videos with AI.
+- [LobbyClip](https://www.lobbyclip.com/) - Generate hotel-lobby duo videos from two photos of friends, couples or pets; free layout previews and paid MP4 generation.
 - [HeyGen Labs](https://labs.heygen.com/) - AI video generation platform:
   - 🎥 Instant video avatar creation
   - 🗣️ Multi-language voice synthesis
